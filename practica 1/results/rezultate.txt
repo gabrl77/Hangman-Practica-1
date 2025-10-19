@@ -1,0 +1,7 @@
+game_id,total_incercari,cuvant_gasit,status,secventa_incercari
+2,8,ICONOGRAFĂ,OK,i n o c g f e ă
+3,10,FAGOCITUL,OK,i r l u t b d f g o
+4,6,APICOLILOR,OK,i e l o a r
+5,6,HIPOPLAZII,OK,i p e l a z
+6,5,PROHODI,OK,r g p d i
+7,6,CIOPLEA,OK,i s c o e a

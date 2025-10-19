@@ -1,0 +1,2 @@
+#nu s-au folosit alte pachete doar librarii standard Python
+#daca va apare eruare "Python was not found; run without arguments to install from the Microsoft Store..." descarcati python de pe site ul oficial iar la instalare bifati optiunea "add python to path"
